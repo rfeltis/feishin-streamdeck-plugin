@@ -1,0 +1,17 @@
+{
+    "version": "1.0.0",
+    "thumbnail": "assets/plugin_icon.png",
+    "id": "com_stryke_FeishinCompanion",
+    "name": "Feishin Companion",
+    "descriptions": {
+        "en_US": "Control Feishin desktop music player with live album art, playback, volume, favorites, ratings, shuffle, and repeat."
+    },
+    "short-descriptions": {
+        "en_US": "Control Feishin music player"
+    },
+    "tags": ["Audio", "Media"],
+    "minimum-app-version": "1.0.0",
+    "app-version": "1.5.0-beta",
+    "description": "Control Feishin desktop music player with live album art, playback, volume, favorites, ratings, shuffle, and repeat.",
+    "short-description": "Control Feishin music player"
+}

@@ -1,0 +1,174 @@
+{
+    "keys": {
+        "0x0": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumSlot",
+                            "settings": { "slot": 0, "play_type": "now" }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "1x0": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumSlot",
+                            "settings": { "slot": 1, "play_type": "now" }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "2x0": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumSlot",
+                            "settings": { "slot": 2, "play_type": "now" }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "3x0": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumSlot",
+                            "settings": { "slot": 3, "play_type": "now" }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "0x1": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumSlot",
+                            "settings": { "slot": 4, "play_type": "now" }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "1x1": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumSlot",
+                            "settings": { "slot": 5, "play_type": "now" }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "2x1": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumSlot",
+                            "settings": { "slot": 6, "play_type": "now" }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "3x1": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumSlot",
+                            "settings": { "slot": 7, "play_type": "now" }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        }
+    },
+    "dials": {
+        "0": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumCategoryDial",
+                            "settings": {}
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "1": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::AlbumPageDial",
+                            "settings": {}
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "2": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::PlayPause",
+                            "settings": {}
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        },
+        "3": {
+            "states": {
+                "0": {
+                    "actions": [
+                        {
+                            "id": "com_stryke_FeishinCompanion::Volume",
+                            "settings": { "mode": "mute", "step": 5 }
+                        }
+                    ],
+                    "image-control-action": 0,
+                    "label-control-actions": [0, 0, 0]
+                }
+            }
+        }
+    }
+}
